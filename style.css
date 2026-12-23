@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #10131c;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 15px;
+  text-align: center;
+  background: #191f2e;
+}
+
+header h1 {
+  font-size: 22px;
+}
+
+header p {
+  color: #aab3c5;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 15px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.stat {
+  background: #20283a;
+  padding: 15px 8px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat span {
+  display: block;
+  font-size: 11px;
+  color: #aab3c5;
+}
+
+.stat strong {
+  display: block;
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+section {
+  margin-top: 25px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 10px;
+  border: 1px solid #39445a;
+  border-radius: 8px;
+  background: #20283a;
+  color: white;
+}
+
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 7px;
+  margin: 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#addBtn {
+  background: #477cff;
+  color: white;
+}
+
+.account {
+  background: #20283a;
+  border: 1px solid #39445a;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.account h3 {
+  margin: 0 0 8px;
+}
+
+.status {
+  color: #9ba8bd;
+  font-size: 13px;
+}
+
+.running {
+  color: #42df9a;
+}
+
+.start {
+  background: #176d4a;
+  color: white;
+}
+
+.stop {
+  background: #a33c45;
+  color: white;
+}
+
+.reset {
+  background: #4a5365;
+  color: white;
+}
+
+.delete {
+  background: #762e37;
+  color: white;
+}
+
+@media (max-width: 450px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
