@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roblox Account Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>ROBLOX CONTROL CENTER</h1>
+    <p>Multi-Account Session Manager</p>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div class="stat">
+        <span>Total Accounts</span>
+        <strong id="total">0</strong>
+      </div>
+
+      <div class="stat">
+        <span>Running Sessions</span>
+        <strong id="running">0</strong>
+      </div>
+
+      <div class="stat">
+        <span>Stopped Sessions</span>
+        <strong id="stopped">0</strong>
+      </div>
+    </section>
+
+    <section class="add">
+      <h2>Add Account</h2>
+      <input id="username" placeholder="Masukkan username">
+      <button id="addBtn">Add Account</button>
+    </section>
+
+    <section>
+      <h2>Account List</h2>
+      <input id="search" placeholder="Cari username...">
+      <div id="accounts"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
